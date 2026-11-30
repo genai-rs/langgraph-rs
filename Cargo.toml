@@ -27,7 +27,7 @@ anyhow = "^1.0.105"
 thiserror = "^2.0.21"
 tracing = "^0.1.44"
 tracing-subscriber = { version = "^0.3.23", features = ["env-filter"] }
-clap = { version = "^4.6.9", features = ["derive"] }
+clap = { version = "^4.6.10", features = ["derive"] }
 pyo3 = { version = "^0.30.1", features = ["auto-initialize"] }
 reqwest = { version = "^0.13.5", features = ["json"] }
 async-trait = "^0.1.92"
